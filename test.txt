@@ -1,2 +1,6 @@
 TESTINGtest
+<<<<<<< HEAD
 TESTING@
+=======
+staging
+>>>>>>> staging
